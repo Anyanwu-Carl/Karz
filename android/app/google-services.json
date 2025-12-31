@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1057863583990",
+    "project_id": "karz-951a4",
+    "storage_bucket": "karz-951a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1057863583990:android:f747684bfb19572be284d7",
+        "android_client_info": {
+          "package_name": "com.example.karz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-CWCV2r3LDRjIPH9yezi7K_Z3DFh2ecc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
